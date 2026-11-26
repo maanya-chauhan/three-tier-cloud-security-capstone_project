@@ -177,7 +177,7 @@ terraform destroy
 
 Review the plan carefully before confirming. RDS deletion protection is disabled in this educational configuration; take a backup first if you need to retain data.
 
-## 5. Security and cost notes
+## 5. Security and cost 
 
 - This educational deployment uses one NAT Gateway to reduce complexity; NAT Gateway, ALB, Fargate, RDS, WAF, data transfer, and log ingestion may incur charges.
 - Choose the smallest suitable task/database sizes for a short lab and destroy resources after testing.
@@ -186,17 +186,3 @@ Review the plan carefully before confirming. RDS deletion protection is disabled
 - Restrict IAM permissions further before production use.
 - Do not commit secrets, state files, credentials, `.env` files, or real customer data.
 
-## 6. Submission checklist
-
-- [ ] Architecture diagram and rationale reviewed.
-- [ ] Terraform formatting and validation completed.
-- [ ] Images built and pushed to ECR.
-- [ ] AWS deployment completed successfully.
-- [ ] HTTPS, WAF, private subnet placement, and database isolation verified.
-- [ ] Evidence screenshots added under `evidence/` (only genuine screenshots).
-- [ ] Security and compliance report updated with actual test results.
-- [ ] Costs reviewed and resources destroyed if no longer required.
-
-## 7. Suggested GitHub upload
-
-Create a new public or private GitHub repository, then upload the contents of this folder (not the ZIP itself if you want the files visible immediately). Never upload `terraform.tfstate`, credentials, or secrets.
